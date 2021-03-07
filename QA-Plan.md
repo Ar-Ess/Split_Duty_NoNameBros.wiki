@@ -10,3 +10,8 @@ In Quality Assurance Section we are explaining the bug reporting and game testin
 * Bug Reporting Method
 * Testing Processes
 * Workflow
+
+***
+
+# Milestones
+
