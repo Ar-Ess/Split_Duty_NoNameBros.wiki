@@ -2,7 +2,7 @@ In Quality Assurance Section we are explaining the bug reporting and game testin
 
 ***
 
-# Index
+## Index
 * Milestones
   * External Milestones
   * Internal Milestones
@@ -13,5 +13,14 @@ In Quality Assurance Section we are explaining the bug reporting and game testin
 
 ***
 
-# Milestones
+## Milestones
+### External Milestones
+During the last week before every milestone delivery, the whole team will be performing several intensive internal QA tests and also some external playtesting sessions to claim the best expercience.
+1. April 18th:
+   * Vertical Slice
+2. May 16th:
+   * Alpha
+3. June 3rd:
+   * Gold
 
+### Internal Milestones
