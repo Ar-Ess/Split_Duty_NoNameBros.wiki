@@ -10,8 +10,6 @@
 
 Music & FX Composer/Producer: [Raxer Sound](https://lnkfi.re/EhBCPZ4v)
 
-Licenses: (Link of every work)
-
 ## 1. Audio Pillars
 
 The audio of this game will follow a certain pillars so each zone, action & response can be listen coherently by the player. Due the difficulty of transmitting certain feelings represented by those Audio Pillars, its meaning will be large but specific enough so can be understood.
@@ -49,6 +47,8 @@ Using this three cores, the music, FX & voice-overs will be composed & produced.
 
 ## 7. Soundtracks licenses
 
-[Soundtrack - Main Menu](https://www.safecreative.org/?wicket:interface=:1::::)
+ - [Soundtrack - Main Menu](https://www.safecreative.org/?wicket:interface=:1::::)
+ - [Soundtrack - Main Village](https://www.safecreative.org/work/2103087115105-st_mainvillage_rpgame)
+
 
 ***
