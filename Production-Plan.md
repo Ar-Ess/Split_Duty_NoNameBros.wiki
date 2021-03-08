@@ -22,7 +22,7 @@ Sprints will be a week long and these will be extended through the whole develop
 
 https://docs.google.com/spreadsheets/d/1bqPh8uffn0NMdfS_sh0_5WCyJJQBcjJN4rYmu5iMb4c/edit#gid=0
 
-# Sprint (Kanban)
+_Sprint (Kanban)_
 https://juanortega-team.monday.com/boards/1110469290/
 
 
