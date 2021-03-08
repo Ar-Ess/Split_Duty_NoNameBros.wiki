@@ -7,9 +7,27 @@
 
 ***
 
-## 1.Audio Pillars
-## 2.Music
-## 3.Sound FX
-## 4.Voice-Over
-## 5.Technology
-## 6.Naming Conventions
+Music Producer: Raxer Sound
+Licenses:
+(Link of every work)
+
+## 1. Audio Pillars
+
+The audio of this game will follow a certain pillars so each zone, action & response can be listen coherently by the player. Due the difficulty of transmitting certain feelings represented by those Audio Pillars, its meaning will be large but specific enough so can be understood.
+
+Based on the thematic of the game, which generates a timeline where everything seems rustic, natural, mystic, the audio has to accompany the listener to an RPG Adventure game. That's why the Audio Pillars will stay around that statement.
+
+### Audio Pillars: 
+1. Adventure-like
+2. Acoustic/Orchestral
+3. Rustic
+
+Using this three cores, the music, FX & voice-overs will be composed & produced.
+
+***
+
+## 2. Music
+## 3. Sound FX
+## 4. Voice-Over
+## 5. Technology
+## 6. Naming Conventions
