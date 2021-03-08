@@ -42,40 +42,10 @@ Risk and contingency list
 | RISK  | PROBABILITY | IMPACT  | SOLUTION |
 | ------------- | ------------- | ------------- | ------------- |
 | A team member leaves the project  | Low  | High  | All the work that was assigned to them has to be reassigned to other members. Probably working extra hours should solve the issue  |
-| A team member falls sick  | Medium  | Medium    | All the work that was assigned to them has to be reassigned to other members. Probably working extra hours should solve the issue  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-
-RISK
-PROBABILITY
-IMPACT
-SOLUTION
-A team member leaves the project
-Low
-High
-All the work that was assigned to them has to be reassigned to other members. Probably working extra hours should solve the issue
-A team member
-fals sick
-Medium
-Medium
-Other team members will have to take over his work until they feel better
-Milestone objectives not completed
-Medium-Low
-High
-Complete the previous milestone before going to the next one
-A team member does not assist to a meeting
-Low
-Medium-Low
-A team member can briefly explain what was talked in the meeting
-Sprint not completed
-Medium
-High
-during the meeting reassign all the tasks that weren’t completed for the next sprint. 
-Get stuck with a code error
-Medium
-High
-Ask team members for help to fix the error as soon as possible
+| A team member falls sick  | Medium  | Medium    | Other team members will have to take over his work until they feel better  |
+| Milestone objectives not completed  | Medium-Low  | High  | Complete the previous milestone before going to the next one  |
+| A team member does not assist to a meeting  | Medium  | Medium-Low  | A team member can briefly explain what was talked in the meeting  |
+| Sprint not completed  | Medium  | High  | During the meeting reassign all the tasks that weren’t completed for the next sprint   |
+| Get stuck with a code error  | Medium  | High  | Ask team members for help to fix the error as soon as possible  |
 
 
