@@ -7,9 +7,9 @@
 
 ***
 
-Music Producer: Raxer Sound
-Licenses:
-(Link of every work)
+Music & FX Composer/Producer: Raxer Sound
+
+Licenses: (Link of every work)
 
 ## 1. Audio Pillars
 
