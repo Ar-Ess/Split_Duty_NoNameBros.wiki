@@ -45,7 +45,9 @@ Using this three cores, the music, FX & voice-overs will be composed & produced.
 
 ***
 
-## 7. Soundtracks licenses
+## 7. Soundtracks licenses & copyright
+
+The producer/composer gave us permission to use freely this soundtrack exclusively for this game. Can not be used in other games without its permission.
 
  - [Soundtrack - Main Menu](https://www.safecreative.org/work/2103087115112-st_mainmenu_rpgame)
  - [Soundtrack - Main Village](https://www.safecreative.org/work/2103087115105-st_mainvillage_rpgame)
