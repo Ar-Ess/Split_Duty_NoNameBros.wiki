@@ -1,5 +1,3 @@
-# AUDIO BIBLE
-***
 1. Audio Pillars
 2. Music
 3. Sound FX
