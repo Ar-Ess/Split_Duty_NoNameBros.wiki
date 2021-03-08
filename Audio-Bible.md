@@ -7,7 +7,7 @@
 
 ***
 
-Music & FX Composer/Producer: Raxer Sound
+Music & FX Composer/Producer: [Raxer Sound](https://lnkfi.re/EhBCPZ4v)
 
 Licenses: (Link of every work)
 
