@@ -87,6 +87,8 @@ To differentiate hostile characters we wanted our enemies to be non-human living
 
 ![](https://github.com/BooStarGamer/RPG_NoNameBros_Game/blob/main/Wiki%20resources/Images/Art%20Bible/Enemies%20insects.PNG)
 
+![](https://github.com/BooStarGamer/RPG_NoNameBros_Game/blob/main/Wiki%20resources/Images/Art%20Bible/Golem.PNG)
+
 ### Bosses 
 
 As a mixture of common enemies and friendly characters we wanted to give a special taste to our bosses. Despite knowing that its design will be strongly defined by the narrative we imagined them with some sort of humanoid appearance but including a terrifying look. Some of the ideas that came up to our heads is to appeal to mythological creatures such as a minotaur or a golem. That although not being completely human, they have the enough personality to receive an important role inside the game’s plot.
