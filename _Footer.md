@@ -15,7 +15,8 @@ We imagined our fantasy universe takes place in a regular medieval-like world. O
 
 We have referred to a medieval-like to describe the type of technology used. But not the political or social structure from that epoch.
 
-
+![Main aesthetic.png]
 Grassy Lands is the name we have given to the first environment of the game. Its purpose is to convey hoy and hope through different elements as the grown and green trees and the presence of water.
+
 
 
