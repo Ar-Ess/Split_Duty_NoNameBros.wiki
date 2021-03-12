@@ -15,7 +15,7 @@ We imagined our fantasy universe takes place in a regular medieval-like world. O
 
 We have referred to a medieval-like to describe the type of technology used. But not the political or social structure from that epoch.
 
-![Main aesthetic.png]
+![](https://github.com/BooStarGamer/RPG_NoNameBros_Game/blob/main/Wiki%20resources/Images/Art%20Bible/Vegetation%20variation.PNG)
 Grassy Lands is the name we have given to the first environment of the game. Its purpose is to convey hoy and hope through different elements as the grown and green trees and the presence of water.
 
 
