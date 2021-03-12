@@ -3,6 +3,7 @@
 This document is used to describe the desired aesthetic and visual tendencies of the very first game prototype. Providing especially moodboards and concept approximations to visually represent those elements we want to bring to our game. Also descriptions when the material isn’t descriptive enough or there aren't current resources available to show the elements wanted.
 Every single photo we have used belongs to an existing videogame or assets created by the video games developers community. They are used to construct a general idea to have in reference, not to take as a copy or imitation.
 
+![](https://github.com/BooStarGamer/RPG_NoNameBros_Game/blob/main/Wiki%20resources/Images/Art%20Bible/Topdown%20view.PNG)
 
 ## Art style
 For our 2D RPG video game we have decided to use the common pixel art aesthetic. That not only describes a particular art style, but also limits the sprite's resolution. Being a good choice for a small project, so that we don’t put any extra effort when selecting or creating our assets.
@@ -16,6 +17,8 @@ We imagined our fantasy universe takes place in a regular medieval-like world. O
 We have referred to a medieval-like to describe the type of technology used. But not the political or social structure from that epoch.
 
 ![](https://github.com/BooStarGamer/RPG_NoNameBros_Game/blob/main/Wiki%20resources/Images/Art%20Bible/Vegetation%20variation.PNG)
+
+![](https://github.com/BooStarGamer/RPG_NoNameBros_Game/blob/main/Wiki%20resources/Images/Art%20Bible/Environments%20palette.PNG)
 
 ### Grassy Lands
 
@@ -41,6 +44,14 @@ Although in the image shown above there is vegetation, we wanted to include this
 As an extra environment we wanted to include one or several dungeon. Although we don’t know yet how to fit it inside the narrative. We thought it is a good structure to build a puzzle around.
 
 ![](https://github.com/BooStarGamer/RPG_NoNameBros_Game/blob/main/Wiki%20resources/Images/Art%20Bible/Dungeon.PNG)
+
+### Special locations
+
+To reinforce the idea of the presence of magic and use of sorcery we wanted to include some special locations that will have particular functionalities and also will help the player to construct a mental idea of the map, as we didn’t want to include any mini map.
+
+Some of them will allow the player to be healed or receive special abilities.
+
+![](https://github.com/BooStarGamer/RPG_NoNameBros_Game/blob/main/Wiki%20resources/Images/Art%20Bible/Special%20locations.PNG)
 
 ## Buildings
 
@@ -99,6 +110,6 @@ Each character will have a preset animation of each of its attacks and actions, 
 ## Loading screens
 Despite of we will have to put some barriers to our creativity due to technical limits. Our main idea is to include in a classical black screen some information of the game while the game is loading. As other games do, as Dark Souls, a different piece of information or advice will be given. We thought this could add an extra layer of depth to our world and it is an easy way to convey the player those things we want when the narrative doesn’t let us.
 
-https://github.com/BooStarGamer/RPG_NoNameBros_Game/blob/main/Wiki%20resources/Images/Art%20Bible/Loading%20screen.PNG
+![](https://github.com/BooStarGamer/RPG_NoNameBros_Game/blob/main/Wiki%20resources/Images/Art%20Bible/Loading%20screen.PNG)
 
 
