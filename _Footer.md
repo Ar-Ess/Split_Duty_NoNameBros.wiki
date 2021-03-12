@@ -18,4 +18,4 @@ We have referred to a medieval-like to describe the type of technology used. But
 
 Grassy Lands is the name we have given to the first environment of the game. Its purpose is to convey hoy and hope through different elements as the grown and green trees and the presence of water.
 
-![](https://www.google.com/search?q=moonlighter&rlz=1C1CHBF_esES927ES927&sxsrf=ALeKk01yTZtyspiPeOF5RqoXIWijdD4ojA:1615546840239&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjvxJ78zKrvAhUB-hQKHdpWBdQQ_AUoAXoECAgQAw&biw=1536&bih=792#imgrc=N7Df_xK_Qmy5nM)
+
