@@ -6,7 +6,7 @@ Every single photo we have used belongs to an existing videogame or assets creat
 
 ## Art style
 For our 2D RPG video game we have decided to use the common pixel art aesthetic. That not only describes a particular art style, but also limits the sprite's resolution. Being a good choice for a small project, so that we don’t put any extra effort when selecting or creating our assets.
-
+![](https://github.com/BooStarGamer/RPG_NoNameBros_Game/blob/main/Wiki%20resources/Images/Art%20Bible/Main%20aesthetic.PNG)
 As the retro video games did, we don’t want to use a wide palette of colors. Because we want every element to be easy to recognise. We will have to avoid smooth gradients and underlining in our assets.
 
 ## Setting and environments
@@ -17,6 +17,7 @@ We have referred to a medieval-like to describe the type of technology used. But
 
 ![](https://github.com/BooStarGamer/RPG_NoNameBros_Game/blob/main/Wiki%20resources/Images/Art%20Bible/Vegetation%20variation.PNG)
 Grassy Lands is the name we have given to the first environment of the game. Its purpose is to convey hoy and hope through different elements as the grown and green trees and the presence of water.
+https://github.com/BooStarGamer/RPG_NoNameBros_Game/blob/main/Wiki%20resources/Images/Art%20Bible/Grassy%20Lands.PNG
 
 
 
