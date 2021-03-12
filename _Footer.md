@@ -17,7 +17,7 @@ We have referred to a medieval-like to describe the type of technology used. But
 
 ![](https://github.com/BooStarGamer/RPG_NoNameBros_Game/blob/main/Wiki%20resources/Images/Art%20Bible/Vegetation%20variation.PNG)
 Grassy Lands is the name we have given to the first environment of the game. Its purpose is to convey hoy and hope through different elements as the grown and green trees and the presence of water.
-https://github.com/BooStarGamer/RPG_NoNameBros_Game/blob/main/Wiki%20resources/Images/Art%20Bible/Grassy%20Lands.PNG
+![](https://github.com/BooStarGamer/RPG_NoNameBros_Game/blob/main/Wiki%20resources/Images/Art%20Bible/Grassy%20Lands.PNG)
 
 
 
