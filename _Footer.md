@@ -114,4 +114,6 @@ Despite of we will have to put some barriers to our creativity due to technical 
 
 ![](https://github.com/BooStarGamer/RPG_NoNameBros_Game/blob/main/Wiki%20resources/Images/Art%20Bible/Loading%20screen.PNG)
 
+## License and copyright
+
 
