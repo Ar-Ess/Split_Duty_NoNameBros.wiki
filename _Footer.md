@@ -85,5 +85,20 @@ As a mixture of common enemies and friendly characters we wanted to give a speci
 ## Dialog system
 We wanted our dialog system to be simple and clear. We didn’t get complicated and leave innovation aside and decided to emulate the classic dialogs used in most RPG video games. Every time a character says something, or the player reads any information, a speech bubble with the proper text inside would pop up.
 
+![](https://github.com/BooStarGamer/RPG_NoNameBros_Game/blob/main/Wiki%20resources/Images/Art%20Bible/Dialog.PNG)
+
+![](https://github.com/BooStarGamer/RPG_NoNameBros_Game/blob/main/Wiki%20resources/Images/Art%20Bible/Pop%20up.PNG)
+
+## Combat system
+
+In order to decide our combat system type we have also recalled to classical systems. We will implement a turn based combat system with a 2D lateral view. Each side of the screen will be placed with either the player’s character or the enemy.
+Each character will have a preset animation of each of its attacks and actions, such as scape or die.
+
+![](https://github.com/BooStarGamer/RPG_NoNameBros_Game/blob/main/Wiki%20resources/Images/Art%20Bible/Combat%20system.PNG)
+
+## Loading screens
+Despite of we will have to put some barriers to our creativity due to technical limits. Our main idea is to include in a classical black screen some information of the game while the game is loading. As other games do, as Dark Souls, a different piece of information or advice will be given. We thought this could add an extra layer of depth to our world and it is an easy way to convey the player those things we want when the narrative doesn’t let us.
+
+https://github.com/BooStarGamer/RPG_NoNameBros_Game/blob/main/Wiki%20resources/Images/Art%20Bible/Loading%20screen.PNG
 
 
