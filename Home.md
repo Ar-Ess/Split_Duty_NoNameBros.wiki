@@ -33,3 +33,9 @@ Programmers: [Juan Ortega](https://github.com/MrPollito), [Oriol Sabaté](https:
 Art: [Martí Daviccino](https://github.com/MartiDavicino), [Víctor Jara](https://github.com/Kerali), [Martí Buxeda](https://github.com/BooStarGamer)
 
 Quality Assurance: [Adrià Belmonte](https://github.com/Croaco), [Oriol Sabaté](https://github.com/urisabate), [Víctor Jara](https://github.com/Kerali)
+
+# Licenses
+## MIT License
+This project is licensed under an unmodified MIT license, which is an OSI-certified license that allows static linking with closed source software. Check  for further details.
+
+Additional licenses will be included next to their respective assets inside the game documents.
