@@ -5,6 +5,7 @@
 ## Genre:
 
 Puzzle RPG Action Game
+Visit GDD Document for [more info](https://github.com/BooStarGamer/RPG_NoNameBros_Game/wiki/1.-Game-Design-Document)
 
 ***
 
