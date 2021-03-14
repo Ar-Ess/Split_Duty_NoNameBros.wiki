@@ -1,1 +1,31 @@
-Welcome to the RPG_NoNameBros_Game wiki!
+## Description:
+
+***
+
+## Genre:
+
+Puzzle RPG Action Game
+
+***
+
+## Target Audience: 
+
+* Regarding the Bartle Type, we can conclude this game is focussed in a mix of Achievers & Explorers. 
+* If you want to speedrun, this game allows you to overpass it without any restriction
+* It is also a game to relax and search for buffs, level up, and get better
+
+***
+
+## Game Team:
+
+Product Owner: [Ramon Santamaria](https://github.com/raysan5)
+
+Project Manager: [Martí Buxeda](https://github.com/BooStarGamer)
+
+Game Designers: [Victor Jara](https://github.com/Kerali), [Juan Ortega](https://github.com/MrPollito), [Martí Buxeda](https://github.com/BooStarGamer), [Martí Daviccino](https://github.com/MartiDavicino), [Adrià Belmonte](https://github.com/Croaco), [Oriol Sabaté](https://github.com/urisabate)
+
+Programmers: [Juan Ortega](https://github.com/MrPollito), [Oriol Sabaté](https://github.com/urisabate), [Martí Buxeda](https://github.com/BooStarGamer)
+
+Art: [Martí Daviccino](https://github.com/MartiDavicino), [Victor Jara](https://github.com/Kerali), [Martí Buxeda](https://github.com/BooStarGamer)
+
+Quality Assurance: [Adrià Belmonte](https://github.com/Croaco), [Oriol Sabaté](https://github.com/urisabate), [Victor Jara](https://github.com/Kerali)
