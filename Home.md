@@ -39,3 +39,10 @@ Quality Assurance: [Adrià Belmonte](https://github.com/Croaco), [Oriol Sabaté]
 This project is licensed under an unmodified MIT license, which is an OSI-certified license that allows static linking with closed source software. Check [LICENSE](https://github.com/BooStarGamer/Split_Duty_NoNameBros/blob/main/LICENSE)  for further details.
 
 Additional licenses will be included next to their respective assets inside the game documents.
+
+## Soundtracks licenses and copyright
+
+The producer/composer gave us permission to use freely these soundtracks exclusively for this game. Can not be used in other games without its permission.
+
+ - [Soundtrack - Main Menu](https://www.safecreative.org/work/2103087115112-st_mainmenu_rpgame)
+ - [Soundtrack - Main Village](https://www.safecreative.org/work/2103087115105-st_mainvillage_rpgame)
