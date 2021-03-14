@@ -2,9 +2,13 @@
 
 We are NoName Bros, a small team of university students coursing a bachelors degree in Game Design and Development in CITM. We aim to create *Split Duty*, a fully fledged turn based 2D RPG where the player is sent on an epic journey to uncover an ancient mistery and defeat all enemies that stand in its way. All this accompanied with diverse party members to approach each encounter no matter how difficult.
 
+***
+
 Something tells me I have to kill the golems, I don't know why or how, but I must. - Kill them... Kill them... -
+
 I have the freedom to follow my feelings and defeat them now or prepare myself to become stronger. Its my decision. - Kill them... Kill them... -
-This is my duty. I don't know the problem, but there is one, an splited one that anyone knows, just my instinct of solving it. 
+
+This is my duty. I don't know the problem, but there is one, an split one that anyone knows, just my instinct of solving it. 
 
 It's my SPLIT DUTY...
 
