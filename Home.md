@@ -12,6 +12,7 @@ I have the freedom to follow my feelings and defeat them now or prepare myself t
 This is my duty. I don't know the problem, but there is one, a split one from this reality. Anybody knows about it, I am just me and my instinct of solving it. - You're not alone... -
 
 It's my SPLIT DUTY...
+![](https://github.com/BooStarGamer/Split_Duty_NoNameBros/blob/main/Wiki%20resources/Images/Art%20Bible/Logo.png)
 
 ***
 
