@@ -9,7 +9,7 @@ Something tells me I have to kill the golems, I don't know why or how, but I mus
 
 I have the freedom to follow my feelings and defeat them now or prepare myself to become stronger. Its my decision. - Kill them... Kill them... -
 
-This is my duty. I don't know the problem, but there is one, a split one. Anyone knows about it, just my instinct of solving it. 
+This is my duty. I don't know the problem, but there is one, a split one from this reality. Anybody knows about it, I am just me and my instinct of solving it. - You're not alone... -
 
 It's my SPLIT DUTY...
 
