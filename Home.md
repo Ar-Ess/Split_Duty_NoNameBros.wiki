@@ -58,3 +58,4 @@ The producer/composer gave us permission to use freely these soundtracks exclusi
 
  - [Soundtrack - Main Menu](https://www.safecreative.org/work/2103087115112-st_mainmenu_rpgame)
  - [Soundtrack - Main Village](https://www.safecreative.org/work/2103087115105-st_mainvillage_rpgame)
+ - [Soundtrack - Main Combat](https://www.safecreative.org/work/2104187538412-split-duty-main-combat-soundtrack)
